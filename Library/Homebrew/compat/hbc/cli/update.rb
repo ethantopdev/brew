@@ -1,10 +1,10 @@
-require "cask/lib/hbc/cli/abstract_command"
+require "hbc/cli/abstract_command"
 
 module Hbc
   class CLI
     module Compat
       class Update < AbstractCommand
-        def self.run(*_ignored)
+        def run
           odisabled "`brew cask update`", "`brew update`"
         end
 
